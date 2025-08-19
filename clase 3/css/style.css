@@ -1,0 +1,27 @@
+:root{
+    --color_principal: #ffffff;
+    --fuente_principal: Arial;
+    --separación_entre_botones: 30px;
+}
+/* 
+Variables en CSS
+Paleta de color o estilos que se repitan 
+*/
+
+/* Selector de etiqueta */
+p{
+    color: var(--color_principal)
+}
+body{
+    background-color:rgb(118, 147, 172);
+}
+
+/* Selector de clase */
+.parrafo{
+    color: var(--color_principal);
+}
+
+/* Selector ID */
+#idParrafo{
+    color:var(--color_principal);
+}
