@@ -1,0 +1,23 @@
+*{
+    color: red; 
+    font-style: italic;
+    /* 0, 0, 0 */
+}
+
+h1{
+    color: blue;
+    /* 0, 0, 1 */
+}
+.titulo{
+    color: chocolate;
+    /* 0, 1, 0 */
+}
+.parrafo{
+    color:darkred;
+    color:blue;
+    /* 0, 1, 0 */
+}
+#idTitulo{
+    color:cornflowerblue;
+    /* 1, 0, 0 */
+}
