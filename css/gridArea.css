@@ -1,0 +1,68 @@
+/* Reset general */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Contenedor */
+.layout{
+    display: grid;
+
+    /* Definir una grilla con nombres */
+    grid-template-areas: 
+    "encabezado encabezado"
+    "menu contenido"
+    "pie pie";
+    /* Definir columnas 
+    
+    Primera columna de 200px
+    segunda columna : flexible ocupe todo el espacio disponible
+    */
+    grid-template-columns: 200px 1fr;
+    /* Definir filas 
+    -fila1: auto /alto del encabezado
+    -fila2: 1fr (el espacio disponible)
+    -fila3: footer que sea automático
+    */
+    grid-template-rows: auto 1fr auto;
+
+    min-height: 100vh;
+
+    font-family: sans-serif;
+
+    /* áreas específicas asignadas */
+    .encabezado{
+        grid-area: encabezado;
+        background-color: darkgray;
+        color:#fff;
+        padding: 80px 30px;
+        text-align: center;
+        font-size: 24px;
+
+    }
+    .menu{
+        grid-area: menu;
+        background-color: darkslategray;
+        color: white;
+        font-size: 16px;
+        padding: 20px;
+    }
+    .contenido{
+        grid-area: contenido;
+        background-color: slategray;
+        color: white;
+        font-size: 12px;
+        padding: 20px;
+    }
+    .pie{
+        grid-area: pie;
+        background-color:black;
+        color: darkgray;
+        text-align: center;
+        font-size: 10px;
+        padding: 20px;
+    }
+}
